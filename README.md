@@ -1,16 +1,28 @@
-# flutter_crud_api
+# Flutter CRUD API
 
-A new Flutter project.
+A Flutter app that performs create, update and delete operations on posts through a REST API, using [JSONPlaceholder](https://jsonplaceholder.typicode.com) as the backend.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Create** a post from a dialog form with input validation
+- **Update** a post and reflect the returned data in the list
+- **Delete** a post and remove it from the list
+- Success and error feedback with snack bars
+- Custom typography with Google Fonts (Montserrat)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## How it works
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+JSONPlaceholder is a fake REST API: it accepts `POST`, `PUT` and `DELETE` requests and returns realistic responses, but does not save changes on the server. The app keeps the resulting posts in local state so the list updates as you work, and resets when the app restarts.
+
+## Getting started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Tech stack
+
+Flutter · `http` · `intl` · `google_fonts`
